@@ -10,3 +10,10 @@ pfx-pass.txt
 
 # Temporary files
 *.log
+
+# AWS CLI installation files
+aws/
+awscliv2.zip
+
+# Generated monitoring logs
+problem-statement-2/logs/*.log

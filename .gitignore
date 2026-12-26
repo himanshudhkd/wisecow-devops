@@ -1,0 +1,12 @@
+# TLS private keys and certificates
+*.key
+*.pfx
+*.crt
+pfx-pass.txt
+
+# Local environment files
+.env
+.env.*
+
+# Temporary files
+*.log

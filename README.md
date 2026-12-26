@@ -564,7 +564,7 @@ kubectl rollout status deployment/wisecow
 Use the HTTPS LoadBalancer endpoint:
 
 ```text
-https://<AWS-LOADBALANCER-DNS>
+https://a3a3f7bfd5d9642b98196842c080b941-1737549976.us-east-1.elb.amazonaws.com
 ```
 
 The application should return a generated fortune/cowsay response.
